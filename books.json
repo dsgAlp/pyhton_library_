@@ -1,0 +1,10 @@
+[
+    {
+        "barkod": "12314353",
+        "kitap_adi": "yeni dunya",
+        "yazar": "george orwel",
+        "dil": "ingilizce",
+        "fiyat": "1500tl",
+        "yayin_evi": "yeni yayin"
+    }
+]
